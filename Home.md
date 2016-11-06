@@ -77,4 +77,4 @@ subject1.OnNext(new MyMessage2()); // Automatically attempts to bind to the publ
 // throws exception at this point: "Cannot bind to 'tcp://127.0.0.1:56001'.
 ```
 
-If we really want good support for many-to-many communication, we will have to support a transport that has some form of centralized message broker, see [Obvs](https://github.com/inter8ection/Obvs).
+If we really want good support for many-to-many communication, we would have to use a library that has some form of centralized message broker such as ActiveMQ or RabbitMQ, see [Obvs](https://github.com/inter8ection/Obvs). However, this would be slower: neither ActiveMQ or RabbitMQ can come close to 120,000 messages/second.
