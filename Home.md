@@ -6,7 +6,9 @@ To avoid dependencies, this class deliberately does not depend on any existing l
 
 You can pass a custom logger in when you instantiate the class:
 
-`SubjectNetMQ<MyMessage> subject = new SubjectNetMQ<MyMessage>("tcp://127.0.0.1:56001", loggerDelegate: msg => Console.Write(msg));`
+```csharp
+var subject = new SubjectNetMQ<MyMessage>("tcp://127.0.0.1:56001", loggerDelegate: msg => Console.Write(msg));
+```
 
 ## Q. How does it know where to send messages?
 
